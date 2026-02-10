@@ -31,7 +31,7 @@ version 3
 ## Learning Objectives
 
 Version 1
-- Apply control theory to real-time stabilization
+- Apply control theory to real-time stabilisation
 - Gain proficiency with drone configuration and tuning
 - Practice embedded hardware integration (sensors, radio, GPS)
 - Develop python and c++ data tools for telemetry and analysis
