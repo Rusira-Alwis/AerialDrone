@@ -11,7 +11,6 @@ flight video 2:
 - throttle control
 
 - note: drone flipping is likely due to legs being caught in grass, try take off on concrete next time
-- note: my first time flying a drone...
 
 successful flight video 1:
 
